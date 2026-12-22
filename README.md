@@ -56,6 +56,10 @@ Turn off "Open at login" in Settings, quit CancelOrAllow, and move it to the Tra
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). To report a security problem, see [SECURITY.md](SECURITY.md).
 
+## License
+
+[MIT](LICENSE). You can use, change and share the code as long as you keep the copyright notice.
+
 ---
 
 CancelOrAllow is an independent project. It is not affiliated with or endorsed by Apple or Microsoft.
