@@ -1,0 +1,10 @@
+{
+  "fill" : { "linear-gradient" : [ "srgb:0.29,0.62,1.00,1.0", "srgb:0.04,0.28,0.78,1.0" ] },
+  "groups" : [
+    { "layers" : [ { "image-name" : "marks.svg", "name" : "marks" } ],
+      "shadow" : { "kind" : "none", "opacity" : 0.5 }, "translucency" : { "enabled" : false, "value" : 0.5 } },
+    { "layers" : [ { "image-name" : "buttons.svg", "name" : "buttons" } ],
+      "shadow" : { "kind" : "neutral", "opacity" : 0.5 }, "translucency" : { "enabled" : false, "value" : 0.5 } }
+  ],
+  "supported-platforms" : { "squares" : [ "macOS" ] }
+}
