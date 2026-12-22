@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>CancelOrAllow: open blocked Mac apps with one click</title>
+<meta name="description" content="CancelOrAllow is a free Mac app that asks Cancel or Allow when macOS blocks an app, so you can skip the trip to Privacy &amp; Security. For Apple silicon and Intel.">
+<link rel="canonical" href="https://cancelorallow.pages.dev/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="stylesheet" href="/style.css">
+<meta name="theme-color" content="#3d8dff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CancelOrAllow">
+<meta property="og:title" content="CancelOrAllow: open blocked Mac apps with one click">
+<meta property="og:description" content="CancelOrAllow is a free Mac app that asks Cancel or Allow when macOS blocks an app, so you can skip the trip to Privacy &amp; Security. For Apple silicon and Intel.">
+<meta property="og:url" content="https://cancelorallow.pages.dev/">
+<meta property="og:image" content="https://cancelorallow.pages.dev/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The CancelOrAllow prompt asking whether to open an app">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "CancelOrAllow", "alternateName": "Cancel or Allow", "url": "https://cancelorallow.pages.dev/"}, {"@type": "SoftwareApplication", "name": "CancelOrAllow", "description": "CancelOrAllow is a free Mac app that asks Cancel or Allow when macOS blocks an app, so you can skip the trip to Privacy & Security. For Apple silicon and Intel.", "url": "https://cancelorallow.pages.dev/", "operatingSystem": "macOS 14 or later", "applicationCategory": "UtilitiesApplication", "softwareVersion": "1.0.0", "downloadUrl": "https://github.com/Dalexen/CancelOrAllow/releases/latest", "image": "https://cancelorallow.pages.dev/icon.png", "screenshot": "https://cancelorallow.pages.dev/og.jpg", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is CancelOrAllow safe to use?", "acceptedAnswer": {"@type": "Answer", "text": "It removes one marker from one app, and only after you click Allow. It has no analytics, accounts or networking code of its own, and all of its source code is public. But any app you allow skips Apple’s check, so only allow apps you trust."}}, {"@type": "Question", "name": "Why does macOS block CancelOrAllow itself?", "acceptedAnswer": {"@type": "Answer", "text": "This release isn’t notarized, which needs a paid Apple Developer account. You’ll have to use Open Anyway once to get started. You can also build the app from source."}}, {"@type": "Question", "name": "Why does it need Full Disk Access?", "acceptedAnswer": {"@type": "Answer", "text": "macOS protects the Applications, Downloads and Desktop folders. Unblocking an app there means changing a marker on it, and that needs permission. Only you can turn this on, in System Settings."}}, {"@type": "Question", "name": "Does it turn off Gatekeeper?", "acceptedAnswer": {"@type": "Answer", "text": "No. Gatekeeper and XProtect, the malware scanner in macOS, stay on. Only the app you allow skips Gatekeeper’s check."}}, {"@type": "Question", "name": "Will it slow down my Mac?", "acceptedAnswer": {"@type": "Answer", "text": "It shouldn’t. It waits for macOS to report a new or blocked app instead of checking over and over. In our test it used 0% CPU and 28 MB of memory while idle."}}, {"@type": "Question", "name": "Can I undo Allow?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Click Block Again next to the app in Settings, and macOS will treat it as a new download."}}]}]}</script>
+</head>
+<body>
+<header class="band hero"><nav aria-label="Main"><a class="home" href="/"><img src="/favicon.svg" width="32" height="32" alt="">CancelOrAllow</a><a href="/open-blocked-mac-app/">Open a blocked app</a><a href="/is-this-mac-app-safe/">Is it safe?</a><a href="https://github.com/Dalexen/CancelOrAllow">GitHub</a></nav>
+<div class="in split"><div>
+<h1>Open blocked Mac apps with one click</h1>
+<p class="lead">When macOS refuses to open an app, it sends you to Privacy &amp; Security to find a button. CancelOrAllow just asks you: Cancel or Allow?</p>
+<div class="get"><a class="btn" href="https://github.com/Dalexen/CancelOrAllow/releases/download/v1.0.0/CancelOrAllow-1.0.0-Apple-Silicon.zip">Download for Apple silicon<small>M1 and later</small></a><a class="btn" href="https://github.com/Dalexen/CancelOrAllow/releases/download/v1.0.0/CancelOrAllow-1.0.0-Intel.zip">Download for Intel<small>Macs with an Intel processor</small></a></div>
+<p class="note">Free. Needs macOS 14 or later. <a href="#download">Read this before your first launch.</a></p>
+</div>
+<div><div class="prompt" role="group" aria-label="Example prompt. Try the buttons.">
+<svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#ffb340"/><path d="M0 40l64-18v27a15 15 0 0 1-15 15H15A15 15 0 0 1 0 49z" fill="#f07f13"/><circle cx="32" cy="32" r="15" fill="#fff"/><path d="M32 23v10l6 5" fill="none" stroke="#b9540a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<h2>Allow “Tiny Timer” to open?</h2>
+<p>Apple hasn’t checked this app for malware, so macOS blocks it. Only allow it if you trust where it came from.</p>
+<p>Developer: unknown (not signed)</p>
+<button type="button" data-say="Tiny Timer opens. You can block it again in Settings.">Allow</button>
+<button type="button" data-go="/is-this-mac-app-safe/">Learn More…</button>
+<button type="button" data-say="Tiny Timer stays blocked. Nothing on your Mac changes.">Cancel</button>
+</div><p class="say" role="status">Try it. This is an example.</p></div></div></header>
+<main>
+<section class="band"><div class="in"><h2>Six steps become one</h2>
+<div class="vs"><div><h3>Without CancelOrAllow</h3><ol><li>Open the app. macOS says no.</li><li>Click Done.</li><li>Open System Settings.</li><li>Go to Privacy &amp; Security and scroll down.</li><li>Click Open Anyway, then confirm.</li><li>Enter your password.</li></ol></div>
+<div><h3>With CancelOrAllow</h3><ol><li>Click Allow or Cancel.</li></ol><p>The prompt usually appears a few seconds after an app lands in Downloads or Applications, before you even try to open it. If macOS blocks an app first, the prompt appears right after.</p></div></div></div></section>
+<section class="band tint"><div class="in"><h2>Quick, but not careless</h2>
+<dl class="facts">
+<div><dt>Asks only about blocked apps</dt><dd>If macOS would open an app anyway, you never see a prompt.</dd></div>
+<div><dt>Shows who made it</dt><dd>You see the developer’s name if macOS can prove it, and where the app was downloaded from if your browser recorded it.</dd></div>
+<div><dt>Refuses the worst cases</dt><dd>Damaged apps, and apps whose certificate was withdrawn, have no Allow button.</dd></div>
+<div><dt>Hard to click by accident</dt><dd>Allow has no keyboard shortcut and stays off for a moment after the prompt appears.</dd></div>
+<div><dt>Explains the risk</dt><dd>Learn More covers warning signs, what to do if something went wrong, and where to get help.</dd></div>
+<div><dt>Looks like macOS</dt><dd>Prompts and windows use Liquid Glass on macOS 26 and later.</dd></div>
+</dl></div></section>
+<section class="band" id="download"><div class="in"><h2>Set it up once</h2>
+<p>To see which Mac you have, choose Apple menu, then About This Mac. “Chip: Apple” means Apple silicon. “Processor” means Intel.</p>
+<div class="dl"><a class="btn" href="https://github.com/Dalexen/CancelOrAllow/releases/download/v1.0.0/CancelOrAllow-1.0.0-Apple-Silicon.zip">Apple silicon<small>Version 1.0.0, 1.8 MB</small></a><a class="btn" href="https://github.com/Dalexen/CancelOrAllow/releases/download/v1.0.0/CancelOrAllow-1.0.0-Intel.zip">Intel<small>Version 1.0.0, 1.8 MB</small></a></div>
+<ol class="steps"><li><h3>1. Move it to Applications</h3><p>Open the zip file, then drag CancelOrAllow to your Applications folder.</p></li>
+<li><h3>2. Open it, the hard way</h3><p>macOS blocks this app too, because Apple hasn’t checked it. Go to System Settings, then Privacy &amp; Security, and click Open Anyway. <a href="/open-blocked-mac-app/">See each step.</a></p></li>
+<li><h3>3. Turn on Full Disk Access</h3><p>CancelOrAllow takes you to the right place. You flip the switch.</p></li></ol>
+<p style="margin-top:20px">Checksums and older versions are on the <a href="https://github.com/Dalexen/CancelOrAllow/releases">releases page</a>. You can also <a href="https://github.com/Dalexen/CancelOrAllow/blob/main/docs/BUILDING.md">build it yourself</a>.</p></div></section>
+<section class="band tint"><div class="in"><h2>Questions</h2>
+<details><summary>Is CancelOrAllow safe to use?</summary><p>It removes one marker from one app, and only after you click Allow. It has no analytics, accounts or networking code of its own, and <a href="https://github.com/Dalexen/CancelOrAllow">all of its source code is public</a>. But any app you allow skips Apple’s check, so only allow apps you trust.</p></details><details><summary>Why does macOS block CancelOrAllow itself?</summary><p>This release isn’t notarized, which needs a paid Apple Developer account. You’ll have to use Open Anyway once to get started. You can also build the app from source.</p></details><details><summary>Why does it need Full Disk Access?</summary><p>macOS protects the Applications, Downloads and Desktop folders. Unblocking an app there means changing a marker on it, and that needs permission. Only you can turn this on, in System Settings.</p></details><details><summary>Does it turn off Gatekeeper?</summary><p>No. Gatekeeper and XProtect, the malware scanner in macOS, stay on. Only the app you allow skips Gatekeeper’s check.</p></details><details><summary>Will it slow down my Mac?</summary><p>It shouldn’t. It waits for macOS to report a new or blocked app instead of checking over and over. In our test it used 0% CPU and 28 MB of memory while idle.</p></details><details><summary>Can I undo Allow?</summary><p>Yes. Click Block Again next to the app in Settings, and macOS will treat it as a new download.</p></details>
+</div></section></main>
+<footer><div class="in"><a href="/#download">Download</a><a href="/open-blocked-mac-app/">Open a blocked Mac app</a><a href="/is-this-mac-app-safe/">Is this Mac app safe?</a><a href="https://github.com/Dalexen/CancelOrAllow">Source code</a><a href="https://github.com/Dalexen/CancelOrAllow/blob/main/SECURITY.md">Security and privacy</a><p>CancelOrAllow is an independent project. It is not affiliated with or endorsed by Apple or Microsoft. Mac and macOS are trademarks of Apple Inc.</p></div></footer>
+<script>
+const say=document.querySelector('.say');
+for(const b of document.querySelectorAll('.prompt button'))b.onclick=()=>{b.dataset.go?location.href=b.dataset.go:say.textContent=b.dataset.say};
+</script>
+</body>
+</html>

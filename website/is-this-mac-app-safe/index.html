@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>How to tell if a Mac app is safe</title>
+<meta name="description" content="Check a Mac app before you open it: good signs, warning signs, how to see who signed it, and what to do if you already opened something bad.">
+<link rel="canonical" href="https://cancelorallow.pages.dev/is-this-mac-app-safe/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="stylesheet" href="/style.css">
+<meta name="theme-color" content="#3d8dff">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CancelOrAllow">
+<meta property="og:title" content="How to tell if a Mac app is safe">
+<meta property="og:description" content="Check a Mac app before you open it: good signs, warning signs, how to see who signed it, and what to do if you already opened something bad.">
+<meta property="og:url" content="https://cancelorallow.pages.dev/is-this-mac-app-safe/">
+<meta property="og:image" content="https://cancelorallow.pages.dev/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The CancelOrAllow prompt asking whether to open an app">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "How to tell if a Mac app is safe", "description": "Check a Mac app before you open it: good signs, warning signs, how to see who signed it, and what to do if you already opened something bad.", "url": "https://cancelorallow.pages.dev/is-this-mac-app-safe/", "image": "https://cancelorallow.pages.dev/og.jpg", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "publisher": {"@type": "Organization", "name": "CancelOrAllow", "url": "https://cancelorallow.pages.dev/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CancelOrAllow", "item": "https://cancelorallow.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "Is this Mac app safe?", "item": "https://cancelorallow.pages.dev/is-this-mac-app-safe/"}]}]}</script>
+</head>
+<body>
+<header class="band hero"><nav aria-label="Main"><a class="home" href="/"><img src="/favicon.svg" width="32" height="32" alt="">CancelOrAllow</a><a href="/open-blocked-mac-app/">Open a blocked app</a><a href="/is-this-mac-app-safe/">Is it safe?</a><a href="https://github.com/Dalexen/CancelOrAllow">GitHub</a></nav><article><h1>How to tell if a Mac app is safe</h1><p class="lead">Ask where it came from and whether you went looking for it. If an ad, a pop-up or a stranger brought you to the app, don’t open it.</p></article></header>
+<main class="band"><article>
+<h2>Good signs</h2><ul><li>You went looking for the app, and got it from the developer’s own website or the App Store.</li><li>macOS can name the developer, and it’s the name you expected.</li><li>Other people discuss it in places the developer doesn’t control.</li></ul>
+<h2>Warning signs</h2><ul><li>A pop-up, ad, email or caller told you to install it.</li><li>It claims to be an update for your browser, Flash or a video player.</li><li>It’s a free copy of something that normally costs money.</li><li>It asks you to paste a command into Terminal, or for your password before it does anything.</li><li>The web address is slightly misspelled.</li></ul>
+<h2>Check it yourself</h2>
+<p><strong>Scan the download.</strong> <a href="https://www.virustotal.com/gui/home/upload">VirusTotal</a> checks a file with dozens of antivirus engines. Files you upload are shared with security companies, so don’t upload anything private. A clean result is a good sign, not a guarantee.</p>
+<p><strong>See who signed it.</strong> Open Terminal, type this command with a space at the end, drag the app into the window, and press Return:</p>
+<pre><code>spctl --assess --verbose --type execute </code></pre>
+<p>“Accepted” with “Notarized Developer ID” means Apple scanned it. “Rejected” means nobody at Apple has checked it.</p>
+<h2>Does “not verified” mean it’s malware?</h2>
+<p>No. Notarization needs a paid Apple Developer account, and many small open source projects don’t have one. It means nobody has checked the app for you, so the decision rests on how much you trust the source.</p>
+<h2 id="opened">If you already opened something bad</h2>
+<ol><li>Disconnect from Wi-Fi or unplug the network cable.</li><li>Quit the app, or force it to quit with Option-Command-Escape. Then move it to the Trash.</li><li>In System Settings, open General, then Login Items &amp; Extensions. Remove anything you don’t recognize.</li><li>In Privacy &amp; Security, turn off anything the app was given, such as Accessibility or Screen Recording.</li><li>From a different device, change your important passwords, starting with email. Turn on two-factor authentication.</li><li>If you entered card or bank details, call your bank using the number on your card.</li><li>If anything still seems wrong, back up your documents, then erase the Mac and <a href="https://support.apple.com/en-us/102655">reinstall macOS</a>.</li></ol>
+<h2>Where to get help</h2>
+<ul><li><a href="https://getsupport.apple.com/">Apple Support</a></li><li><a href="https://support.apple.com/en-us/102560">If your Apple Account was compromised</a></li><li><a href="https://haveibeenpwned.com/">Have I Been Pwned</a>: check whether your email appears in known data breaches</li><li>US: <a href="https://www.identitytheft.gov/">IdentityTheft.gov</a> and the <a href="https://www.ic3.gov/">FBI Internet Crime Complaint Center</a></li><li>UK: <a href="https://www.reportfraud.police.uk/">Report Fraud</a></li><li>Canada: <a href="https://antifraudcentre-centreantifraude.ca/">Canadian Anti-Fraud Centre</a></li><li>EU: <a href="https://www.europol.europa.eu/report-a-crime/report-cybercrime-online">Europol’s list of national reporting sites</a></li></ul>
+<h2>See this advice when it matters</h2><p>CancelOrAllow, a free Mac app, shows who made an app and where it came from before you open it. This advice is one click away in every prompt.</p>
+<div class="dl"><a class="btn" href="/#download">Get CancelOrAllow</a></div>
+</article></main>
+<footer><div class="in"><a href="/#download">Download</a><a href="/open-blocked-mac-app/">Open a blocked Mac app</a><a href="/is-this-mac-app-safe/">Is this Mac app safe?</a><a href="https://github.com/Dalexen/CancelOrAllow">Source code</a><a href="https://github.com/Dalexen/CancelOrAllow/blob/main/SECURITY.md">Security and privacy</a><p>CancelOrAllow is an independent project. It is not affiliated with or endorsed by Apple or Microsoft. Mac and macOS are trademarks of Apple Inc.</p></div></footer>
+</body>
+</html>

@@ -49,3 +49,9 @@ Then unzip the app, run `xcrun stapler staple CancelOrAllow.app`, and zip it aga
 1. Change `VERSION`.
 2. Run `swift test` and both builds.
 3. Create a GitHub release named `v` plus the version, and attach both zips and their SHA-256 checksums.
+
+## The website
+
+`website/` holds plain HTML and CSS with no build step. Cloudflare Pages publishes it at [cancelorallow.pages.dev](https://cancelorallow.pages.dev) whenever `main` changes. When you release a new version, update the download links and version number in `website/index.html`.
+
+The text file with a long random name lets the site tell search engines about updates through [IndexNow](https://www.indexnow.org). It is meant to be public.

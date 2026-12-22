@@ -1,0 +1,9 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Preview copies must not compete with the real site in search results.
+https://:version.cancelorallow.pages.dev/*
+  X-Robots-Tag: noindex
