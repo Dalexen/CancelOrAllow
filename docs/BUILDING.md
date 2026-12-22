@@ -52,6 +52,6 @@ Then unzip the app, run `xcrun stapler staple CancelOrAllow.app`, and zip it aga
 
 ## The website
 
-`website/` holds plain HTML and CSS with no build step. Cloudflare Pages publishes it at [cancelorallow.pages.dev](https://cancelorallow.pages.dev) whenever `main` changes. When you release a new version, update the download links and version number in `website/index.html`.
+`website/` holds plain HTML and CSS with no build step. Cloudflare Pages publishes it at [cancelorallow.noahwilliams.cc](https://cancelorallow.noahwilliams.cc) and [cancelorallow.pages.dev](https://cancelorallow.pages.dev) whenever `main` changes. The first is the main address: canonical links tell search engines to list that one. When you release a new version, update the download links and version number in `website/index.html`.
 
 The text file with a long random name lets the site tell search engines about updates through [IndexNow](https://www.indexnow.org). It is meant to be public.

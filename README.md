@@ -8,7 +8,7 @@ When macOS refuses to open an app that Apple hasn't checked, it normally sends y
 
 The name comes from Apple's 2007 "Get a Mac" ad about Windows Vista's security prompts.
 
-[Website](https://cancelorallow.pages.dev) · [Download](https://github.com/Dalexen/CancelOrAllow/releases/latest) · [How it works](docs/ARCHITECTURE.md) · [Security and privacy](SECURITY.md)
+[Website](https://cancelorallow.noahwilliams.cc) · [Download](https://github.com/Dalexen/CancelOrAllow/releases/latest) · [How it works](docs/ARCHITECTURE.md) · [Security and privacy](SECURITY.md)
 
 <img src="docs/images/prompt.png" width="260" alt="The CancelOrAllow prompt: Allow “Sketchy Tool” to open? Apple hasn't checked this app for malware, so macOS blocks it. Buttons: Allow, Learn More, Cancel.">
 

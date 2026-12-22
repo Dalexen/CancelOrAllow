@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cancelorallow.pages.dev/sitemap.xml
+Sitemap: https://cancelorallow.noahwilliams.cc/sitemap.xml
